@@ -2,7 +2,8 @@
 
 Jake Metzger
 ECON 3015A: Programming for Economics and Analytics  
-Cal Poly San Luis Obispo | Fall 2026
+Cal Poly San Luis Obispo
+December 2026
 
 ## Project Overview
 
@@ -47,7 +48,7 @@ The results suggest that historical price and volume data provide limited predic
 
 The economic implication is that a precision score above 50% is not sufficient evidence of useful market forecasting. A meaningful evaluation must account for how often the market rises and compare results against an appropriate alternative.
 
-The analysis does not incorporate external economic factors, such as interest rates, inflation, corporate earnings, or unexpected news. Precision and accuracy also do not measure investment profitability, since return magnitudes, trading costs, and execution timing are not modeled. Future work could incorporate additional economic indicators, evaluate different market conditions, and test investment returns.
+The analysis does not use external economic factors, such as interest rates, inflation, corporate earnings, or unexpected news. Precision and accuracy also do not measure investment profitability, since many features are not modeled. Future work could incorporate additional economic indicators, look at different market conditions, and test investment returns.
 
 ## Project Resources
 
