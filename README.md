@@ -1,12 +1,9 @@
 # Predicting S&P 500 Market Direction with Machine Learning
 
-Jake Metzger
-
-ECON 3015A: Programming for Economics and Analytics  
-
-Cal Poly San Luis Obispo
-
-December 2026
+|Jake Metzger|
+|ECON 3015A: Programming for Economics and Analytics|  
+|Cal Poly San Luis Obispo|
+|December 2026|
 
 ## Project Overview
 
